@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Interpretar Lisboa Caminhando — Visitas Guiadas a Pé</title>
+<meta name="description" content="Cinco roteiros guiados a pé por Lisboa, com Cristina Leal: história medieval, gastronomia, presença africana, Descobrimentos e as antigas judiarias.">
+<link rel="icon" href="assets/img/logo.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-page="index">
+
+<header class="site-header">
+  <div class="wrap">
+    <a href="index.html" class="brand">
+      <img src="assets/img/logo.jpg" alt="LegibleCity">
+      <span class="brand-text" data-i18n="nav.brand">Interpretar Lisboa Caminhando</span>
+    </a>
+    <div class="header-actions">
+      <button class="btn btn-ghost" data-open-conditions data-i18n="common.conditionsBtn">Condições</button>
+      <div class="lang-switch">
+        <button class="lang-current" id="langCurrent" type="button" aria-haspopup="true">
+          <span id="langCurrentLabel">Português</span> ▾
+        </button>
+        <div class="lang-menu" id="langMenu"></div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="hero-media" style="background-image:url('assets/img/imperio-hero.jpg')"></div>
+  <div class="wrap">
+    <div class="hero-inner">
+      <p class="eyebrow" data-i18n="hero.eyebrow">LegibleCity · Passeios Temáticos</p>
+      <h1 data-i18n="hero.title">Interpretar Lisboa, caminhando</h1>
+      <p class="lede" data-i18n="hero.subtitle">Cinco roteiros a pé, guiados por Cristina Leal.</p>
+      <a href="#tours" class="btn btn-terracotta" data-i18n="hero.cta">Ver as visitas</a>
+    </div>
+  </div>
+</section>
+
+<div class="azulejo-strip"></div>
+
+<section class="section" id="tours">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 data-i18n="nav.tours">Visitas</h2>
+      <div class="rule"></div>
+    </div>
+    <div class="tour-grid" id="tourGrid"></div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-brand" data-i18n="nav.brand">Interpretar Lisboa Caminhando</div>
+    <div class="footer-links">
+      <button type="button" data-open-conditions data-i18n="common.conditionsBtn">Condições</button>
+    </div>
+    <div class="footer-rights">LegibleCity · Cristina Leal — <span data-i18n="common.footerRights">Todos os direitos reservados.</span></div>
+  </div>
+</footer>
+
+<div class="modal-overlay" id="condOverlay">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="condTitle">
+    <button class="modal-close" data-close-conditions aria-label="Fechar">&times;</button>
+    <h2 id="condTitle">Condições e Notas</h2>
+    <div id="condBody"></div>
+  </div>
+</div>
+
+<script src="assets/js/i18n.js"></script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>
