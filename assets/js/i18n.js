@@ -125,7 +125,7 @@ const I18N = {
         },
         {
           "heading": "Reservas e pagamento",
-          "body": "Reservas e informações adicionais, incluindo o programa detalhado das visitas e as respetivas acessibilidades: cristina@lcportugal.com. O pagamento deve ser efetuado até 24 horas antes do início do passeio, por transferência bancária ou MBWay. Para emissão de recibo-fatura, indique no e-mail o nome completo, morada e NIF do beneficiário."
+          "body": "Reservas e informações adicionais, incluindo o programa detalhado das visitas e as respetivas acessibilidades: cristinamarialealguia@gmail.com. O pagamento deve ser efetuado até 24 horas antes do início do passeio, por transferência bancária ou MBWay. Para emissão de recibo-fatura, indique no e-mail o nome completo, morada e NIF do beneficiário."
         },
         {
           "heading": "Política de cancelamento",
@@ -133,7 +133,7 @@ const I18N = {
         },
         {
           "heading": "Proteção de dados pessoais",
-          "body": "De acordo com a legislação em vigor, os dados pessoais fornecidos serão incorporados no ficheiro de dados da empresa, com a finalidade de gestão da agenda de contactos. Pode exercer os seus direitos de acesso, retificação, oposição e apagamento através do e-mail cristina@lcportugal.com."
+          "body": "De acordo com a legislação em vigor, os dados pessoais fornecidos serão incorporados no ficheiro de dados da empresa, com a finalidade de gestão da agenda de contactos. Pode exercer os seus direitos de acesso, retificação, oposição e apagamento através do e-mail cristinamarialealguia@gmail.com."
         },
         {
           "heading": "Recomendações",
@@ -266,7 +266,7 @@ const I18N = {
         },
         {
           "heading": "Bookings and payment",
-          "body": "Bookings and further information, including the detailed tour programme and accessibility, at: cristina@lcportugal.com. Payment must be made up to 24 hours before the tour starts, by bank transfer or MBWay. To request an invoice, please state the full name, address and tax number of the payer in your e-mail."
+          "body": "Bookings and further information, including the detailed tour programme and accessibility, at: cristinamarialealguia@gmail.com. Payment must be made up to 24 hours before the tour starts, by bank transfer or MBWay. To request an invoice, please state the full name, address and tax number of the payer in your e-mail."
         },
         {
           "heading": "Cancellation policy",
@@ -274,7 +274,7 @@ const I18N = {
         },
         {
           "heading": "Personal data protection",
-          "body": "In accordance with applicable legislation, the personal data provided will be added to the company's contact database. You may exercise your rights of access, rectification, objection and erasure via cristina@lcportugal.com."
+          "body": "In accordance with applicable legislation, the personal data provided will be added to the company's contact database. You may exercise your rights of access, rectification, objection and erasure via cristinamarialealguia@gmail.com."
         },
         {
           "heading": "Recommendations",
@@ -407,7 +407,7 @@ const I18N = {
         },
         {
           "heading": "Réservations et paiement",
-          "body": "Réservations et informations complémentaires, y compris le programme détaillé des visites et leur accessibilité : cristina@lcportugal.com. Le paiement doit être effectué jusqu'à 24 heures avant le début de la visite, par virement bancaire ou MBWay. Pour l'émission d'une facture, veuillez indiquer par e-mail le nom complet, l'adresse et le numéro fiscal du bénéficiaire."
+          "body": "Réservations et informations complémentaires, y compris le programme détaillé des visites et leur accessibilité : cristinamarialealguia@gmail.com. Le paiement doit être effectué jusqu'à 24 heures avant le début de la visite, par virement bancaire ou MBWay. Pour l'émission d'une facture, veuillez indiquer par e-mail le nom complet, l'adresse et le numéro fiscal du bénéficiaire."
         },
         {
           "heading": "Politique d'annulation",
@@ -415,7 +415,7 @@ const I18N = {
         },
         {
           "heading": "Protection des données personnelles",
-          "body": "Conformément à la législation en vigueur, les données personnelles fournies seront intégrées au fichier de contacts de l'entreprise. Vous pouvez exercer vos droits d'accès, de rectification, d'opposition et d'effacement via cristina@lcportugal.com."
+          "body": "Conformément à la législation en vigueur, les données personnelles fournies seront intégrées au fichier de contacts de l'entreprise. Vous pouvez exercer vos droits d'accès, de rectification, d'opposition et d'effacement via cristinamarialealguia@gmail.com."
         },
         {
           "heading": "Recommandations",
@@ -548,7 +548,7 @@ const I18N = {
         },
         {
           "heading": "Reservas y pago",
-          "body": "Reservas e información adicional, incluido el programa detallado de las visitas y su accesibilidad: cristina@lcportugal.com. El pago debe efectuarse hasta 24 horas antes del inicio del paseo, por transferencia bancaria o MBWay. Para solicitar factura, indique en el correo el nombre completo, la dirección y el NIF del titular."
+          "body": "Reservas e información adicional, incluido el programa detallado de las visitas y su accesibilidad: cristinamarialealguia@gmail.com. El pago debe efectuarse hasta 24 horas antes del inicio del paseo, por transferencia bancaria o MBWay. Para solicitar factura, indique en el correo el nombre completo, la dirección y el NIF del titular."
         },
         {
           "heading": "Política de cancelación",
@@ -556,7 +556,7 @@ const I18N = {
         },
         {
           "heading": "Protección de datos personales",
-          "body": "De acuerdo con la legislación vigente, los datos personales facilitados se incorporarán al fichero de contactos de la empresa. Puede ejercer sus derechos de acceso, rectificación, oposición y supresión a través de cristina@lcportugal.com."
+          "body": "De acuerdo con la legislación vigente, los datos personales facilitados se incorporarán al fichero de contactos de la empresa. Puede ejercer sus derechos de acceso, rectificación, oposición y supresión a través de cristinamarialealguia@gmail.com."
         },
         {
           "heading": "Recomendaciones",
@@ -689,7 +689,7 @@ const I18N = {
         },
         {
           "heading": "Reserveringen en betaling",
-          "body": "Reserveringen en aanvullende informatie, waaronder het gedetailleerde programma van de tours en de toegankelijkheid ervan: cristina@lcportugal.com. Betaling dient uiterlijk 24 uur vóór aanvang van de tour te gebeuren, per bankoverschrijving of MBWay. Vermeld voor het aanvragen van een factuur de volledige naam, het adres en het fiscaal nummer van de begunstigde in uw e-mail."
+          "body": "Reserveringen en aanvullende informatie, waaronder het gedetailleerde programma van de tours en de toegankelijkheid ervan: cristinamarialealguia@gmail.com. Betaling dient uiterlijk 24 uur vóór aanvang van de tour te gebeuren, per bankoverschrijving of MBWay. Vermeld voor het aanvragen van een factuur de volledige naam, het adres en het fiscaal nummer van de begunstigde in uw e-mail."
         },
         {
           "heading": "Annuleringsbeleid",
@@ -697,7 +697,7 @@ const I18N = {
         },
         {
           "heading": "Bescherming van persoonsgegevens",
-          "body": "In overeenstemming met de geldende wetgeving worden de verstrekte persoonsgegevens opgenomen in het contactenbestand van het bedrijf. U kunt uw rechten op inzage, rectificatie, bezwaar en verwijdering uitoefenen via cristina@lcportugal.com."
+          "body": "In overeenstemming met de geldende wetgeving worden de verstrekte persoonsgegevens opgenomen in het contactenbestand van het bedrijf. U kunt uw rechten op inzage, rectificatie, bezwaar en verwijdering uitoefenen via cristinamarialealguia@gmail.com."
         },
         {
           "heading": "Aanbevelingen",
@@ -830,7 +830,7 @@ const I18N = {
         },
         {
           "heading": "Buchung und Zahlung",
-          "body": "Buchungen und weitere Informationen, einschließlich des detaillierten Tourprogramms und der Barrierefreiheit: cristina@lcportugal.com. Die Zahlung muss bis 24 Stunden vor Beginn der Tour per Banküberweisung oder MBWay erfolgen. Für eine Rechnung geben Sie bitte per E-Mail den vollständigen Namen, die Adresse und die Steuernummer des Begünstigten an."
+          "body": "Buchungen und weitere Informationen, einschließlich des detaillierten Tourprogramms und der Barrierefreiheit: cristinamarialealguia@gmail.com. Die Zahlung muss bis 24 Stunden vor Beginn der Tour per Banküberweisung oder MBWay erfolgen. Für eine Rechnung geben Sie bitte per E-Mail den vollständigen Namen, die Adresse und die Steuernummer des Begünstigten an."
         },
         {
           "heading": "Stornierungsbedingungen",
@@ -838,7 +838,7 @@ const I18N = {
         },
         {
           "heading": "Schutz personenbezogener Daten",
-          "body": "Gemäß der geltenden Gesetzgebung werden die bereitgestellten personenbezogenen Daten in die Kontaktdatenbank des Unternehmens aufgenommen. Sie können Ihre Rechte auf Zugang, Berichtigung, Widerspruch und Löschung über cristina@lcportugal.com ausüben."
+          "body": "Gemäß der geltenden Gesetzgebung werden die bereitgestellten personenbezogenen Daten in die Kontaktdatenbank des Unternehmens aufgenommen. Sie können Ihre Rechte auf Zugang, Berichtigung, Widerspruch und Löschung über cristinamarialealguia@gmail.com ausüben."
         },
         {
           "heading": "Empfehlungen",
@@ -971,7 +971,7 @@ const I18N = {
         },
         {
           "heading": "Prenotazioni e pagamento",
-          "body": "Prenotazioni e ulteriori informazioni, incluso il programma dettagliato delle visite e la relativa accessibilità: cristina@lcportugal.com. Il pagamento deve essere effettuato fino a 24 ore prima dell'inizio della visita, tramite bonifico bancario o MBWay. Per la richiesta di fattura, indicare via e-mail nome completo, indirizzo e codice fiscale del beneficiario."
+          "body": "Prenotazioni e ulteriori informazioni, incluso il programma dettagliato delle visite e la relativa accessibilità: cristinamarialealguia@gmail.com. Il pagamento deve essere effettuato fino a 24 ore prima dell'inizio della visita, tramite bonifico bancario o MBWay. Per la richiesta di fattura, indicare via e-mail nome completo, indirizzo e codice fiscale del beneficiario."
         },
         {
           "heading": "Politica di cancellazione",
@@ -979,7 +979,7 @@ const I18N = {
         },
         {
           "heading": "Protezione dei dati personali",
-          "body": "In conformità con la normativa vigente, i dati personali forniti saranno inseriti nell'archivio contatti dell'azienda. È possibile esercitare i diritti di accesso, rettifica, opposizione e cancellazione tramite cristina@lcportugal.com."
+          "body": "In conformità con la normativa vigente, i dati personali forniti saranno inseriti nell'archivio contatti dell'azienda. È possibile esercitare i diritti di accesso, rettifica, opposizione e cancellazione tramite cristinamarialealguia@gmail.com."
         },
         {
           "heading": "Raccomandazioni",
@@ -1112,7 +1112,7 @@ const I18N = {
         },
         {
           "heading": "Bokning och betalning",
-          "body": "Bokningar och ytterligare information, inklusive detaljerat turprogram och tillgänglighet: cristina@lcportugal.com. Betalning ska ske senast 24 timmar innan turen börjar, via banköverföring eller MBWay. För fakturaunderlag, ange fullständigt namn, adress och skatteregistreringsnummer i ditt e-postmeddelande."
+          "body": "Bokningar och ytterligare information, inklusive detaljerat turprogram och tillgänglighet: cristinamarialealguia@gmail.com. Betalning ska ske senast 24 timmar innan turen börjar, via banköverföring eller MBWay. För fakturaunderlag, ange fullständigt namn, adress och skatteregistreringsnummer i ditt e-postmeddelande."
         },
         {
           "heading": "Avbokningspolicy",
@@ -1120,7 +1120,7 @@ const I18N = {
         },
         {
           "heading": "Skydd av personuppgifter",
-          "body": "I enlighet med gällande lagstiftning kommer de lämnade personuppgifterna att läggas till i företagets kontaktregister. Du kan utöva din rätt till tillgång, rättelse, invändning och radering via cristina@lcportugal.com."
+          "body": "I enlighet med gällande lagstiftning kommer de lämnade personuppgifterna att läggas till i företagets kontaktregister. Du kan utöva din rätt till tillgång, rättelse, invändning och radering via cristinamarialealguia@gmail.com."
         },
         {
           "heading": "Rekommendationer",
